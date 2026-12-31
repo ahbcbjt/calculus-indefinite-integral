@@ -1,0 +1,4 @@
+- [🏠 全章索引](https://ahbcbjt.github.io/calculus-all-chapters/)
+- [← 第三章 微分中值定理与导数应用](https://ahbcbjt.github.io/calculus-mean-value/)
+- [第五章 定积分 →](https://ahbcbjt.github.io/calculus-definite-integral/)
+- [🐙 GitHub](https://github.com/ahbcbjt/calculus-indefinite-integral)
